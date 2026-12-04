@@ -1,0 +1,4 @@
+cd "C:\Users\tarun\OneDrive\Desktop\Nemotron 3 ultra\booknest"
+git remote add origin https://github.com/YOUR_USERNAME/booknest.git
+git branch -M main
+git push -u origin mai
